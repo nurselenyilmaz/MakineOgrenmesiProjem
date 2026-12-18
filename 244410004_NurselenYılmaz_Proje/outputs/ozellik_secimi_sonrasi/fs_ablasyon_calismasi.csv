@@ -1,0 +1,20 @@
+﻿Ablasyon Türü,Konfigürasyon,Model,Hold-out Doğruluk (%),Hold-out F1 (%),5-Kat CV Doğruluk (%)
+Öznitelik Grubu,Sadece Zaman Alanı (40 özellik),Lojistik Regresyon,61.9,55.56,76.33
+Öznitelik Grubu,Sadece Zaman Alanı (40 özellik),SVM,66.67,58.82,75.29
+Öznitelik Grubu,Sadece Zaman Alanı (40 özellik),Rastgele Orman,66.67,63.16,69.38
+Öznitelik Grubu,Sadece Zaman Alanı (40 özellik),Gradient Boosting,61.9,55.56,67.43
+Öznitelik Grubu,Sadece Zaman Alanı (40 özellik),YSA (MLP),57.14,52.63,69.29
+Öznitelik Grubu,Sadece Frekans Alanı (20 özellik),Lojistik Regresyon,71.43,72.73,73.38
+Öznitelik Grubu,Sadece Frekans Alanı (20 özellik),SVM,76.19,78.26,68.38
+Öznitelik Grubu,Sadece Frekans Alanı (20 özellik),Rastgele Orman,71.43,72.73,69.24
+Öznitelik Grubu,Sadece Frekans Alanı (20 özellik),Gradient Boosting,71.43,70.0,69.29
+Öznitelik Grubu,Sadece Frekans Alanı (20 özellik),YSA (MLP),76.19,78.26,72.29
+Öznitelik Grubu,Tam Özellik Seti (60 özellik),Lojistik Regresyon,66.67,66.67,82.19
+Öznitelik Grubu,Tam Özellik Seti (60 özellik),SVM,76.19,73.68,82.19
+Öznitelik Grubu,Tam Özellik Seti (60 özellik),Rastgele Orman,71.43,70.0,69.29
+Öznitelik Grubu,Tam Özellik Seti (60 özellik),Gradient Boosting,61.9,55.56,68.43
+Öznitelik Grubu,Tam Özellik Seti (60 özellik),YSA (MLP),71.43,66.67,78.29
+YSA Mimarisi,"Gizli Katman: (32,)",YSA (MLP),80.95,80.0,79.24
+YSA Mimarisi,"Gizli Katman: (64,)",YSA (MLP),80.95,77.78,78.19
+YSA Mimarisi,"Gizli Katman: (64, 32)",YSA (MLP),71.43,66.67,78.29
+YSA Mimarisi,"Gizli Katman: (128, 64, 32)",YSA (MLP),80.95,77.78,75.33

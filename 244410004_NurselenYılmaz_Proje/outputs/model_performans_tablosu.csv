@@ -1,0 +1,15 @@
+﻿Model,Doğrulama,Doğruluk,Duyarlılık,Özgüllük,F1-Skoru
+1. Lojistik Regresyon,Hold-out (%80-%20),71.43,63.64,80.0,70.0
+1. Lojistik Regresyon,5-Kat Çapraz Doğr.,80.19,78.36,82.0,79.85
+2. Destek Vektör Makinesi (SVM),Hold-out (%80-%20),71.43,54.55,90.0,66.67
+2. Destek Vektör Makinesi (SVM),5-Kat Çapraz Doğr.,78.29,74.73,82.0,77.67
+3. k-En Yakın Komşu (k-NN),Hold-out (%80-%20),61.9,36.36,90.0,50.0
+3. k-En Yakın Komşu (k-NN),5-Kat Çapraz Doğr.,59.38,39.27,80.0,49.9
+4. Karar Ağacı (Decision Tree),Hold-out (%80-%20),61.9,45.45,80.0,55.56
+4. Karar Ağacı (Decision Tree),5-Kat Çapraz Doğr.,65.43,72.91,58.0,68.16
+5. Yapay Sinir Ağları (YSA),Hold-out (%80-%20),85.71,90.91,80.0,86.96
+5. Yapay Sinir Ağları (YSA),5-Kat Çapraz Doğr.,77.19,78.36,76.0,77.81
+6. Rastgele Orman (Bagging Topluluk),Hold-out (%80-%20),71.43,63.64,80.0,70.0
+6. Rastgele Orman (Bagging Topluluk),5-Kat Çapraz Doğr.,73.24,78.73,68.0,74.74
+7. Gradient Boosting (Boosting Topluluk),Hold-out (%80-%20),80.95,72.73,90.0,80.0
+7. Gradient Boosting (Boosting Topluluk),5-Kat Çapraz Doğr.,63.38,67.09,60.0,63.16
